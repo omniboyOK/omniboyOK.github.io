@@ -1,0 +1,626 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="googlebot" content="noindex, nofollow" />
+    <link rel="icon" type="image/png" href="/icon.png" />
+    <title>Términos y Condiciones — Criss Cross: Dungeons</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg-primary: #e8f7f2;
+        --bg-secondary: #ffffff;
+        --bg-soft: #e0faf2;
+        --color-border: #112211;
+        --color-text: #112211;
+        --color-text-muted: #446655;
+        --primary: #35b08b;
+        --secondary: #088f67;
+        --bg-dots: rgba(6, 214, 160, 0.14);
+        --font-heading: 'Outfit', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+        --font-body: 'Space Grotesk', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+        --shadow: 3px 3px 0px #112211;
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      html {
+        -webkit-text-size-adjust: 100%;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        font-family: var(--font-body);
+        color: var(--color-text);
+        background-color: var(--bg-primary);
+        background-image: radial-gradient(var(--bg-dots) 1.5px, transparent 1.5px);
+        background-size: 24px 24px;
+        line-height: 1.65;
+        padding: 36px 20px 56px;
+      }
+
+      .page-wrap {
+        width: 100%;
+        max-width: 780px;
+        margin: 0 auto;
+      }
+
+      .top-bar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        flex-wrap: wrap;
+        margin-bottom: 18px;
+      }
+
+      .brand-pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 7px 14px;
+        background-color: var(--bg-secondary);
+        border: 1.5px solid var(--color-border);
+        border-radius: 999px;
+        box-shadow: 2px 2px 0px var(--color-border);
+        font-family: var(--font-heading);
+        font-size: 0.9rem;
+        font-weight: 700;
+        letter-spacing: 0.01em;
+      }
+
+      .brand-dot {
+        width: 9px;
+        height: 9px;
+        border-radius: 50%;
+        background-color: var(--primary);
+        border: 1.5px solid var(--color-border);
+        flex-shrink: 0;
+      }
+
+      .lang-tabs {
+        display: inline-flex;
+        gap: 8px;
+        background-color: var(--bg-secondary);
+        padding: 5px;
+        border: 1.5px solid var(--color-border);
+        border-radius: 8px;
+        box-shadow: 2px 2px 0px var(--color-border);
+      }
+
+      .lang-tab {
+        appearance: none;
+        border: 1.5px solid transparent;
+        border-radius: 6px;
+        background: transparent;
+        color: var(--color-text);
+        font-family: var(--font-heading);
+        font-size: 0.95rem;
+        font-weight: 600;
+        padding: 7px 16px;
+        cursor: pointer;
+        transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.12s ease;
+      }
+
+      .lang-tab:hover {
+        background-color: var(--bg-soft);
+      }
+
+      .lang-tab:focus-visible {
+        outline: 2px solid var(--secondary);
+        outline-offset: 2px;
+      }
+
+      .lang-tab[aria-selected='true'] {
+        background-color: var(--primary);
+        border-color: var(--color-border);
+        color: var(--color-text);
+        font-weight: 700;
+      }
+
+      .doc-card {
+        background-color: var(--bg-secondary);
+        border: 1.5px solid var(--color-border);
+        border-radius: 10px;
+        box-shadow: var(--shadow);
+        padding: 36px 40px;
+      }
+
+      .doc-header {
+        padding-bottom: 20px;
+        margin-bottom: 24px;
+        border-bottom: 1.5px solid var(--color-border);
+      }
+
+      h1 {
+        margin: 0 0 14px;
+        font-family: var(--font-heading);
+        font-size: clamp(1.65rem, 3.4vw, 2.25rem);
+        font-weight: 800;
+        line-height: 1.18;
+        letter-spacing: -0.02em;
+      }
+
+      .meta-list {
+        display: grid;
+        gap: 6px;
+        margin: 0;
+        padding: 14px 16px;
+        background-color: var(--bg-soft);
+        border: 1.5px solid var(--color-border);
+        border-radius: 6px;
+        font-size: 0.95rem;
+      }
+
+      .meta-list p {
+        margin: 0;
+      }
+
+      section + section {
+        margin-top: 24px;
+      }
+
+      h2 {
+        margin: 0 0 8px;
+        font-family: var(--font-heading);
+        font-size: 1.2rem;
+        font-weight: 700;
+        line-height: 1.3;
+        color: var(--secondary);
+      }
+
+      p {
+        margin: 0 0 12px;
+        font-size: 1rem;
+      }
+
+      p:last-child {
+        margin-bottom: 0;
+      }
+
+      ul {
+        margin: 8px 0 0;
+        padding-left: 22px;
+      }
+
+      li {
+        margin-bottom: 6px;
+      }
+
+      li:last-child {
+        margin-bottom: 0;
+      }
+
+      code {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 0.9em;
+        background-color: var(--bg-soft);
+        border: 1px solid rgba(17, 34, 17, 0.2);
+        border-radius: 4px;
+        padding: 1px 6px;
+        word-break: break-word;
+      }
+
+      a.contact-link {
+        color: var(--secondary);
+        font-weight: 600;
+        text-decoration: underline;
+        text-underline-offset: 3px;
+      }
+
+      a.contact-link:hover {
+        color: var(--color-text);
+      }
+
+      [hidden] {
+        display: none !important;
+      }
+
+      @media (max-width: 640px) {
+        body {
+          padding: 20px 14px 40px;
+        }
+
+        .top-bar {
+          margin-bottom: 14px;
+        }
+
+        .lang-tabs {
+          width: 100%;
+        }
+
+        .lang-tab {
+          flex: 1 1 0;
+          text-align: center;
+          padding: 9px 12px;
+        }
+
+        .doc-card {
+          padding: 24px 18px;
+        }
+
+        h2 {
+          font-size: 1.12rem;
+        }
+
+        p,
+        li {
+          font-size: 0.97rem;
+        }
+      }
+
+      @media print {
+        body {
+          background: #ffffff;
+          padding: 0;
+        }
+
+        .top-bar {
+          display: none;
+        }
+
+        .doc-card {
+          border: none;
+          box-shadow: none;
+          padding: 0;
+        }
+
+        h2 {
+          color: #112211;
+        }
+      }
+    </style>
+    <noscript>
+      <style>
+        #panel-en[hidden] {
+          display: block !important;
+          margin-top: 32px;
+          padding-top: 32px;
+          border-top: 1.5px dashed #112211;
+        }
+      </style>
+    </noscript>
+  </head>
+  <body>
+    <main class="page-wrap">
+      <div class="top-bar">
+        <div class="brand-pill">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span>Omniboy · Criss Cross: Dungeons</span>
+        </div>
+
+        <div class="lang-tabs" role="tablist" aria-label="Idioma / Language">
+          <button
+            type="button"
+            class="lang-tab"
+            id="tab-es"
+            role="tab"
+            aria-selected="true"
+            aria-controls="panel-es"
+          >
+            Español
+          </button>
+          <button
+            type="button"
+            class="lang-tab"
+            id="tab-en"
+            role="tab"
+            aria-selected="false"
+            aria-controls="panel-en"
+            tabindex="-1"
+          >
+            English
+          </button>
+        </div>
+      </div>
+
+      <div class="doc-card">
+        <article id="panel-es" role="tabpanel" aria-labelledby="tab-es" lang="es">
+          <header class="doc-header">
+            <h1>Términos y Condiciones — Criss Cross: Dungeons</h1>
+            <div class="meta-list">
+              <p><strong>Última actualización:</strong> 6 de diciembre de 2026</p>
+              <p><strong>Desarrollador:</strong> Omniboy (Pablo Barrea)</p>
+              <p>
+                <strong>Contacto:</strong>
+                <a class="contact-link" href="mailto:barrea.pablo@gmail.com">barrea.pablo@gmail.com</a>
+              </p>
+            </div>
+          </header>
+
+          <section>
+            <h2>1. Aceptación de los términos</h2>
+            <p>
+              Al descargar, instalar o utilizar la aplicación <strong>Criss Cross: Dungeons</strong>
+              (<code>com.omniboy.crisscrossdungeons</code>), aceptás estos Términos y Condiciones. Si no estás de
+              acuerdo con ellos, no utilices la aplicación.
+            </p>
+          </section>
+
+          <section>
+            <h2>2. Descripción del juego</h2>
+            <p>
+              <em>Criss Cross: Dungeons</em> es un videojuego roguelite de palabras por turnos, gratuito
+              (<em>free-to-play</em>), disponible para dispositivos móviles (Android e iOS). El juego utiliza monedas
+              virtuales internas exclusivas de la partida que no tienen valor monetario real, no pueden canjearse por
+              dinero ni transferirse fuera del juego. La aplicación no incluye compras integradas (IAP).
+            </p>
+          </section>
+
+          <section>
+            <h2>3. Licencia de uso</h2>
+            <p>
+              Omniboy te otorga una licencia limitada, personal, no exclusiva, intransferible y revocable para descargar
+              y usar la aplicación únicamente con fines personales y no comerciales. No está permitido:
+            </p>
+            <ul>
+              <li>Copiar, modificar, distribuir, vender o alquilar ninguna parte de la aplicación.</li>
+              <li>
+                Realizar ingeniería inversa, descompilar o intentar extraer el código fuente, salvo cuando la ley
+                aplicable lo permita expresamente.
+              </li>
+              <li>Usar la aplicación con fines ilícitos o que afecten su funcionamiento normal.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2>4. Edad mínima</h2>
+            <p>
+              El juego está destinado a público general y no está dirigido específicamente a menores de 13 años (o la
+              edad mínima equivalente según la legislación de tu país).
+            </p>
+          </section>
+
+          <section>
+            <h2>5. Progreso local y respaldos</h2>
+            <p>
+              La aplicación funciona sin cuentas de usuario, sin servidores propios y sin guardado en la nube. Todo el
+              progreso se almacena localmente en tu dispositivo. El juego ofrece una función opcional de exportación e
+              importación manual de respaldo en formato JSON bajo tu exclusiva responsabilidad. Omniboy no es responsable
+              por la pérdida de progreso ocasionada por desinstalación, cambio o falla del dispositivo, o pérdida de
+              archivos de respaldo.
+            </p>
+          </section>
+
+          <section>
+            <h2>6. Publicidad de terceros</h2>
+            <p>
+              La aplicación puede mostrar anuncios con recompensa opcionales a través de <strong>Google AdMob</strong>
+              cuando el dispositivo cuenta con conexión a internet, aplicando los mecanismos de consentimiento
+              <strong>Google UMP</strong> (en el EEE, Reino Unido y Suiza) y
+              <strong>App Tracking Transparency (ATT)</strong> en iOS. Omniboy no controla el contenido, los productos ni
+              los servicios promocionados por terceros en dichos anuncios.
+            </p>
+          </section>
+
+          <section>
+            <h2>7. Propiedad intelectual</h2>
+            <p>
+              Todos los derechos de propiedad intelectual sobre <em>Criss Cross: Dungeons</em>, incluyendo su código,
+              diseño, mecánicas, gráficos, personajes, textos, sonidos y la marca <strong>Omniboy</strong>, pertenecen a
+              Omniboy / Pablo Barrea o a sus respectivos licenciantes.
+            </p>
+          </section>
+
+          <section>
+            <h2>8. Exclusión de garantías y limitación de responsabilidad</h2>
+            <p>
+              La aplicación se ofrece "tal cual" (<em>as is</em>) y "según disponibilidad", sin garantías expresas ni
+              implícitas de funcionamiento ininterrumpido o libre de errores. En la máxima medida permitida por la ley
+              aplicable, Omniboy no será responsable por daños indirectos, incidentales o consecuentes derivados del uso
+              o la imposibilidad de uso de la aplicación.
+            </p>
+          </section>
+
+          <section>
+            <h2>9. Tiendas de aplicaciones (Google Play y App Store)</h2>
+            <p>
+              Estos Términos y Condiciones se celebran exclusivamente entre vos y Omniboy, y no con Google LLC ni Apple
+              Inc. Dichas plataformas no son responsables por la aplicación ni por su contenido, mantenimiento o soporte.
+              El uso de la aplicación también está sujeto a los términos de servicio de la tienda desde la cual la
+              descargaste.
+            </p>
+          </section>
+
+          <section>
+            <h2>10. Modificaciones</h2>
+            <p>
+              Omniboy puede actualizar la aplicación o modificar estos Términos y Condiciones en cualquier momento. Los
+              cambios entrarán en vigencia al publicarse en esta misma dirección web con la fecha de actualización
+              correspondiente.
+            </p>
+          </section>
+
+          <section>
+            <h2>11. Contacto</h2>
+            <p>
+              Para consultas, soporte o reclamos relacionados con estos Términos y Condiciones, podés escribir a
+              <strong><a class="contact-link" href="mailto:barrea.pablo@gmail.com">barrea.pablo@gmail.com</a></strong>.
+            </p>
+          </section>
+        </article>
+
+        <article id="panel-en" role="tabpanel" aria-labelledby="tab-en" lang="en" hidden>
+          <header class="doc-header">
+            <h1>Terms and Conditions — Criss Cross: Dungeons</h1>
+            <div class="meta-list">
+              <p><strong>Last updated:</strong> December 6, 2026</p>
+              <p><strong>Developer:</strong> Omniboy (Pablo Barrea)</p>
+              <p>
+                <strong>Contact:</strong>
+                <a class="contact-link" href="mailto:barrea.pablo@gmail.com">barrea.pablo@gmail.com</a>
+              </p>
+            </div>
+          </header>
+
+          <section>
+            <h2>1. Acceptance of Terms</h2>
+            <p>
+              By downloading, installing, or using <strong>Criss Cross: Dungeons</strong>
+              (<code>com.omniboy.crisscrossdungeons</code>), you agree to these Terms and Conditions. If you do not
+              agree, do not use the app.
+            </p>
+          </section>
+
+          <section>
+            <h2>2. Description of the App</h2>
+            <p>
+              <em>Criss Cross: Dungeons</em> is a free-to-play turn-based word roguelite game for mobile devices
+              (Android and iOS). The game uses in-run virtual currency that has no real-world monetary value and cannot
+              be exchanged for money or transferred outside the app. The app does not include in-app purchases (IAP).
+            </p>
+          </section>
+
+          <section>
+            <h2>3. License to Use</h2>
+            <p>
+              Omniboy grants you a limited, personal, non-exclusive, non-transferable, and revocable license to download
+              and use the app solely for personal, non-commercial entertainment. You may not:
+            </p>
+            <ul>
+              <li>Copy, modify, distribute, sell, or lease any part of the app.</li>
+              <li>
+                Reverse engineer, decompile, or attempt to extract the source code, except where expressly permitted by
+                applicable law.
+              </li>
+              <li>Use the app for unlawful purposes or in any way that interferes with its normal operation.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2>4. Minimum Age</h2>
+            <p>
+              The game is intended for a general audience and is not specifically directed at children under 13 years of
+              age (or the equivalent minimum age in your jurisdiction).
+            </p>
+          </section>
+
+          <section>
+            <h2>5. Local Progress and Backups</h2>
+            <p>
+              The app operates without user accounts, proprietary servers, or cloud saves. All game progress is stored
+              locally on your device. An optional manual JSON backup export/import feature is provided under your sole
+              responsibility. Omniboy is not responsible for loss of progress due to uninstallation, device change or
+              failure, or lost backup files.
+            </p>
+          </section>
+
+          <section>
+            <h2>6. Third-Party Advertising</h2>
+            <p>
+              The app may display optional rewarded advertisements via <strong>Google AdMob</strong> when an internet
+              connection is available, respecting <strong>Google UMP</strong> consent (in the EEA, UK, and Switzerland)
+              and <strong>App Tracking Transparency (ATT)</strong> on iOS. Omniboy does not control the content,
+              products, or services promoted in third-party ads.
+            </p>
+          </section>
+
+          <section>
+            <h2>7. Intellectual Property</h2>
+            <p>
+              All intellectual property rights in <em>Criss Cross: Dungeons</em>, including its code, design, mechanics,
+              graphics, characters, text, audio, and the <strong>Omniboy</strong> brand, belong to Omniboy / Pablo
+              Barrea or their respective licensors.
+            </p>
+          </section>
+
+          <section>
+            <h2>8. Disclaimer of Warranties and Limitation of Liability</h2>
+            <p>
+              The app is provided "as is" and "as available," without express or implied warranties of uninterrupted or
+              error-free operation. To the maximum extent permitted by applicable law, Omniboy shall not be liable for
+              any indirect, incidental, or consequential damages arising from the use of or inability to use the app.
+            </p>
+          </section>
+
+          <section>
+            <h2>9. App Stores (Google Play and Apple App Store)</h2>
+            <p>
+              These Terms and Conditions are between you and Omniboy only, not with Google LLC or Apple Inc. Those
+              platforms are not responsible for the app, its content, maintenance, or support. Your use of the app is
+              also subject to the terms of service of the store from which you downloaded it.
+            </p>
+          </section>
+
+          <section>
+            <h2>10. Changes to These Terms</h2>
+            <p>
+              Omniboy may update the app or modify these Terms and Conditions at any time. Changes take effect upon
+              posting at this URL with the updated date.
+            </p>
+          </section>
+
+          <section>
+            <h2>11. Contact</h2>
+            <p>
+              For questions, support, or inquiries regarding these Terms and Conditions, please contact
+              <strong><a class="contact-link" href="mailto:barrea.pablo@gmail.com">barrea.pablo@gmail.com</a></strong>.
+            </p>
+          </section>
+        </article>
+      </div>
+    </main>
+
+    <script>
+      (function () {
+        var titles = {
+          es: 'Términos y Condiciones — Criss Cross: Dungeons',
+          en: 'Terms and Conditions — Criss Cross: Dungeons',
+        };
+        var tabEs = document.getElementById('tab-es');
+        var tabEn = document.getElementById('tab-en');
+        var panelEs = document.getElementById('panel-es');
+        var panelEn = document.getElementById('panel-en');
+
+        function setLang(lang) {
+          var isEn = lang === 'en';
+          tabEs.setAttribute('aria-selected', String(!isEn));
+          tabEn.setAttribute('aria-selected', String(isEn));
+          tabEs.tabIndex = isEn ? -1 : 0;
+          tabEn.tabIndex = isEn ? 0 : -1;
+          panelEs.hidden = isEn;
+          panelEn.hidden = !isEn;
+          document.documentElement.lang = isEn ? 'en' : 'es';
+          document.title = titles[isEn ? 'en' : 'es'];
+        }
+
+        tabEs.addEventListener('click', function () {
+          setLang('es');
+        });
+        tabEn.addEventListener('click', function () {
+          setLang('en');
+        });
+
+        [tabEs, tabEn].forEach(function (tab) {
+          tab.addEventListener('keydown', function (event) {
+            if (event.key === 'ArrowRight' || event.key === 'ArrowLeft') {
+              var next = tab === tabEs ? tabEn : tabEs;
+              next.click();
+              next.focus();
+            }
+          });
+        });
+
+        var params = new URLSearchParams(window.location.search);
+        var initialLang = params.get('lang');
+        if (initialLang === 'en' || window.location.hash === '#en') {
+          setLang('en');
+        } else {
+          setLang('es');
+        }
+      })();
+    </script>
+  </body>
+</html>
