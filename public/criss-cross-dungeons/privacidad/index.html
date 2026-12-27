@@ -1,0 +1,776 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="googlebot" content="noindex, nofollow" />
+    <link rel="icon" type="image/png" href="/icon.png" />
+    <title>Política de Privacidad — Criss Cross: Dungeons</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg-primary: #e8f7f2;
+        --bg-secondary: #ffffff;
+        --bg-soft: #e0faf2;
+        --color-border: #112211;
+        --color-text: #112211;
+        --color-text-muted: #446655;
+        --primary: #35b08b;
+        --secondary: #088f67;
+        --bg-dots: rgba(6, 214, 160, 0.14);
+        --font-heading: 'Outfit', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+        --font-body: 'Space Grotesk', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+        --shadow: 3px 3px 0px #112211;
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      html {
+        -webkit-text-size-adjust: 100%;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        font-family: var(--font-body);
+        color: var(--color-text);
+        background-color: var(--bg-primary);
+        background-image: radial-gradient(var(--bg-dots) 1.5px, transparent 1.5px);
+        background-size: 24px 24px;
+        line-height: 1.65;
+        padding: 36px 20px 56px;
+      }
+
+      .page-wrap {
+        width: 100%;
+        max-width: 780px;
+        margin: 0 auto;
+      }
+
+      .top-bar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        flex-wrap: wrap;
+        margin-bottom: 18px;
+      }
+
+      .brand-pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 7px 14px;
+        background-color: var(--bg-secondary);
+        border: 1.5px solid var(--color-border);
+        border-radius: 999px;
+        box-shadow: 2px 2px 0px var(--color-border);
+        font-family: var(--font-heading);
+        font-size: 0.9rem;
+        font-weight: 700;
+        letter-spacing: 0.01em;
+      }
+
+      .brand-dot {
+        width: 9px;
+        height: 9px;
+        border-radius: 50%;
+        background-color: var(--primary);
+        border: 1.5px solid var(--color-border);
+        flex-shrink: 0;
+      }
+
+      .lang-tabs {
+        display: inline-flex;
+        gap: 8px;
+        background-color: var(--bg-secondary);
+        padding: 5px;
+        border: 1.5px solid var(--color-border);
+        border-radius: 8px;
+        box-shadow: 2px 2px 0px var(--color-border);
+      }
+
+      .lang-tab {
+        appearance: none;
+        border: 1.5px solid transparent;
+        border-radius: 6px;
+        background: transparent;
+        color: var(--color-text);
+        font-family: var(--font-heading);
+        font-size: 0.95rem;
+        font-weight: 600;
+        padding: 7px 16px;
+        cursor: pointer;
+        transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.12s ease;
+      }
+
+      .lang-tab:hover {
+        background-color: var(--bg-soft);
+      }
+
+      .lang-tab:focus-visible {
+        outline: 2px solid var(--secondary);
+        outline-offset: 2px;
+      }
+
+      .lang-tab[aria-selected='true'] {
+        background-color: var(--primary);
+        border-color: var(--color-border);
+        color: var(--color-text);
+        font-weight: 700;
+      }
+
+      .doc-card {
+        background-color: var(--bg-secondary);
+        border: 1.5px solid var(--color-border);
+        border-radius: 10px;
+        box-shadow: var(--shadow);
+        padding: 36px 40px;
+      }
+
+      .doc-header {
+        padding-bottom: 20px;
+        margin-bottom: 24px;
+        border-bottom: 1.5px solid var(--color-border);
+      }
+
+      h1 {
+        margin: 0 0 14px;
+        font-family: var(--font-heading);
+        font-size: clamp(1.65rem, 3.4vw, 2.25rem);
+        font-weight: 800;
+        line-height: 1.18;
+        letter-spacing: -0.02em;
+      }
+
+      .meta-list {
+        display: grid;
+        gap: 6px;
+        margin: 0;
+        padding: 14px 16px;
+        background-color: var(--bg-soft);
+        border: 1.5px solid var(--color-border);
+        border-radius: 6px;
+        font-size: 0.95rem;
+      }
+
+      .meta-list p {
+        margin: 0;
+      }
+
+      section + section {
+        margin-top: 24px;
+      }
+
+      h2 {
+        margin: 0 0 8px;
+        font-family: var(--font-heading);
+        font-size: 1.2rem;
+        font-weight: 700;
+        line-height: 1.3;
+        color: var(--secondary);
+      }
+
+      h3 {
+        margin: 14px 0 6px;
+        font-family: var(--font-heading);
+        font-size: 1.03rem;
+        font-weight: 700;
+        color: var(--color-text);
+      }
+
+      p {
+        margin: 0 0 12px;
+        font-size: 1rem;
+      }
+
+      p:last-child {
+        margin-bottom: 0;
+      }
+
+      ul {
+        margin: 8px 0 12px;
+        padding-left: 22px;
+      }
+
+      ul:last-child {
+        margin-bottom: 0;
+      }
+
+      li {
+        margin-bottom: 6px;
+      }
+
+      li:last-child {
+        margin-bottom: 0;
+      }
+
+      code {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 0.9em;
+        background-color: var(--bg-soft);
+        border: 1px solid rgba(17, 34, 17, 0.2);
+        border-radius: 4px;
+        padding: 1px 6px;
+        word-break: break-word;
+      }
+
+      a.contact-link {
+        color: var(--secondary);
+        font-weight: 600;
+        text-decoration: underline;
+        text-underline-offset: 3px;
+      }
+
+      a.contact-link:hover {
+        color: var(--color-text);
+      }
+
+      [hidden] {
+        display: none !important;
+      }
+
+      @media (max-width: 640px) {
+        body {
+          padding: 20px 14px 40px;
+        }
+
+        .top-bar {
+          margin-bottom: 14px;
+        }
+
+        .lang-tabs {
+          width: 100%;
+        }
+
+        .lang-tab {
+          flex: 1 1 0;
+          text-align: center;
+          padding: 9px 12px;
+        }
+
+        .doc-card {
+          padding: 24px 18px;
+        }
+
+        h2 {
+          font-size: 1.12rem;
+        }
+
+        p,
+        li {
+          font-size: 0.97rem;
+        }
+      }
+
+      @media print {
+        body {
+          background: #ffffff;
+          padding: 0;
+        }
+
+        .top-bar {
+          display: none;
+        }
+
+        .doc-card {
+          border: none;
+          box-shadow: none;
+          padding: 0;
+        }
+
+        h2 {
+          color: #112211;
+        }
+      }
+    </style>
+    <noscript>
+      <style>
+        #panel-en[hidden] {
+          display: block !important;
+          margin-top: 32px;
+          padding-top: 32px;
+          border-top: 1.5px dashed #112211;
+        }
+      </style>
+    </noscript>
+  </head>
+  <body>
+    <main class="page-wrap">
+      <div class="top-bar">
+        <div class="brand-pill">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span>Omniboy · Criss Cross: Dungeons</span>
+        </div>
+
+        <div class="lang-tabs" role="tablist" aria-label="Idioma / Language">
+          <button
+            type="button"
+            class="lang-tab"
+            id="tab-es"
+            role="tab"
+            aria-selected="true"
+            aria-controls="panel-es"
+          >
+            Español
+          </button>
+          <button
+            type="button"
+            class="lang-tab"
+            id="tab-en"
+            role="tab"
+            aria-selected="false"
+            aria-controls="panel-en"
+            tabindex="-1"
+          >
+            English
+          </button>
+        </div>
+      </div>
+
+      <div class="doc-card">
+        <article id="panel-es" role="tabpanel" aria-labelledby="tab-es" lang="es">
+          <header class="doc-header">
+            <h1>Política de Privacidad — Criss Cross: Dungeons</h1>
+            <div class="meta-list">
+              <p><strong>Última actualización:</strong> 27 de diciembre de 2026</p>
+              <p><strong>Aplicación:</strong> Criss Cross: Dungeons (<code>com.omniboy.crisscrossdungeons</code>)</p>
+              <p><strong>Desarrollador / Responsable:</strong> Omniboy (Pablo Barrea)</p>
+              <p>
+                <strong>Contacto:</strong>
+                <a class="contact-link" href="mailto:barrea.pablo@gmail.com">barrea.pablo@gmail.com</a>
+              </p>
+              <p>
+                <strong>Documento relacionado:</strong>
+                <a class="contact-link" href="../terminos/">Términos y Condiciones</a>
+              </p>
+            </div>
+          </header>
+
+          <section>
+            <h2>1. Resumen general</h2>
+            <p>
+              Esta Política de Privacidad explica cómo se trata la información cuando utilizás el videojuego móvil
+              <strong>Criss Cross: Dungeons</strong> (<code>com.omniboy.crisscrossdungeons</code>), desarrollado por
+              <strong>Omniboy (Pablo Barrea)</strong>.
+            </p>
+            <p>
+              Omniboy <strong>no</strong> opera servidores propios ni cuentas de usuario propias, y <strong>no</strong>
+              recopila, almacena ni vende datos personales directamente. La aplicación tampoco incluye compras
+              integradas (IAP), Firebase ni herramientas propias de analítica o reporte de errores. Solo utiliza
+              servicios de terceros de Google (<strong>Google AdMob</strong> y, opcionalmente en Android,
+              <strong>Google Play Games Services</strong>), detallados más abajo.
+            </p>
+          </section>
+
+          <section>
+            <h2>2. Datos almacenados localmente en tu dispositivo</h2>
+            <p>
+              Tu progreso en el juego, preferencias y estadísticas de partida se almacenan de forma local en tu
+              dispositivo. Además, la aplicación ofrece una función opcional de exportación e importación manual de
+              respaldo en formato JSON, que queda completamente bajo tu control. Omniboy no tiene acceso a esos datos
+              locales ni a los archivos de respaldo que generes.
+            </p>
+          </section>
+
+          <section>
+            <h2>3. Servicios de terceros y datos que pueden procesar</h2>
+            <p>
+              Para ofrecer anuncios opcionales con recompensa y funciones opcionales de juego en Android, la aplicación
+              integra únicamente los siguientes servicios de Google LLC:
+            </p>
+
+            <h3>a) Google AdMob (publicidad)</h3>
+            <p>
+              Cuando tu dispositivo tiene conexión a internet, la aplicación puede mostrar anuncios con recompensa
+              opcionales mediante <strong>Google AdMob</strong> (sin redes de mediación adicionales). Para entregar,
+              medir, limitar la frecuencia y prevenir el fraude en los anuncios, Google AdMob puede recopilar y procesar
+              automáticamente:
+            </p>
+            <ul>
+              <li>Identificadores de publicidad del dispositivo (como el ID de publicidad de Android / <code>AD_ID</code>).</li>
+              <li>Ubicación aproximada derivada de la dirección IP.</li>
+              <li>Información técnica del dispositivo, sistema operativo e interacciones con los anuncios.</li>
+              <li>Diagnósticos y métricas de rendimiento del SDK publicitario.</li>
+            </ul>
+            <p>
+              En el Espacio Económico Europeo (EEE), el Reino Unido y Suiza, la aplicación utiliza
+              <strong>Google User Messaging Platform (UMP)</strong> para solicitar tu consentimiento antes de inicializar
+              la medición y personalización publicitaria. Podés consultar cómo trata Google estos datos en la
+              <a class="contact-link" href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer"
+                >Política de Privacidad de Google</a
+              >
+              y en
+              <a
+                class="contact-link"
+                href="https://policies.google.com/technologies/partner-sites"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Cómo usa Google la información de sitios o apps que utilizan sus servicios</a
+              >.
+            </p>
+
+            <h3>b) Google Play Games Services (opcional en Android)</h3>
+            <p>
+              En Android podés elegir, de manera totalmente opcional, iniciar sesión con tu cuenta de
+              <strong>Google Play Games</strong>. Si decidís hacerlo, el servicio procesa:
+            </p>
+            <ul>
+              <li>Tu identificador de jugador (<code>playerId</code>) y nombre visible (<code>displayName</code>) de Google Play Games.</li>
+              <li>El progreso de tus logros dentro del juego.</li>
+              <li>
+                Tu partida guardada en la nube mediante <strong>Google Play Games Snapshots</strong> (el mismo archivo de
+                progreso del juego sincronizado con tu cuenta de Google).
+              </li>
+            </ul>
+            <p>
+              No es obligatorio iniciar sesión con Google Play Games para jugar. El tratamiento de estos datos se rige
+              por la
+              <a class="contact-link" href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer"
+                >Política de Privacidad de Google</a
+              >.
+            </p>
+          </section>
+
+          <section>
+            <h2>4. Permisos del dispositivo</h2>
+            <p>
+              La versión de Android utiliza únicamente los permisos técnicos necesarios para ejecutar el juego,
+              sincronizar respaldos o conectarse con Google AdMob y Google Play Games (como acceso a internet, estado de
+              red, vibración, audio y permisos de ID de publicidad/AdServices gestionados por el SDK de Google).
+            </p>
+            <p>
+              La aplicación <strong>no</strong> solicita ni accede a cámara, micrófono, ubicación precisa (GPS),
+              contactos, calendario, SMS ni notificaciones push.
+            </p>
+          </section>
+
+          <section>
+            <h2>5. Privacidad de menores</h2>
+            <p>
+              <em>Criss Cross: Dungeons</em> está dirigida a público general y no está diseñada ni dirigida
+              específicamente a menores de 13 años (o la edad mínima equivalente según la legislación aplicable en tu
+              país). Omniboy no recopila intencionadamente datos personales de menores. Si sos padre, madre o tutor y
+              creés que un menor proporcionó datos personales, escribinos a
+              <a class="contact-link" href="mailto:barrea.pablo@gmail.com">barrea.pablo@gmail.com</a> para revisarlo y
+              ayudarte.
+            </p>
+          </section>
+
+          <section>
+            <h2>6. Conservación, control y eliminación de datos</h2>
+            <p>
+              Dado que Omniboy no mantiene cuentas propias ni servidores propios, no conservamos datos personales tuyos
+              en bases de datos propias. Podés controlar o eliminar la información asociada al juego en cualquier
+              momento:
+            </p>
+            <ul>
+              <li>
+                <strong>Progreso local:</strong> se elimina por completo al borrar los datos de la aplicación desde los
+                ajustes de Android o al desinstalar <em>Criss Cross: Dungeons</em>.
+              </li>
+              <li>
+                <strong>Guardado en la nube y perfil de Google Play Games:</strong> podés desconectar el juego o eliminar
+                los datos guardados en la nube desde la app <em>Google Play Games</em> (<em>Ajustes &gt; Eliminar datos y
+                cuenta de Play Games</em>) o desde la configuración de tu cuenta de Google.
+              </li>
+              <li>
+                <strong>Preferencias de publicidad e ID de publicidad:</strong> podés restablecer o eliminar el ID de
+                publicidad desde <em>Ajustes &gt; Google &gt; Anuncios</em> en tu dispositivo Android y gestionar la
+                personalización en
+                <a class="contact-link" href="https://adssettings.google.com" target="_blank" rel="noopener noreferrer"
+                  >adssettings.google.com</a
+                >.
+              </li>
+            </ul>
+          </section>
+
+          <section>
+            <h2>7. Seguridad y transferencias internacionales</h2>
+            <p>
+              Las comunicaciones con Google AdMob y Google Play Games se realizan cifradas en tránsito (HTTPS/TLS). Al
+              tratarse de servicios prestados por Google LLC, la información técnica procesada por dichos SDKs puede ser
+              alojada y procesada en servidores ubicados fuera de tu país de residencia, bajo las garantías y políticas
+              de seguridad de Google.
+            </p>
+          </section>
+
+          <section>
+            <h2>8. Tus derechos</h2>
+            <p>
+              Según tu lugar de residencia (incluyendo la Ley 25.326 de Protección de Datos Personales en Argentina, el
+              RGPD en el EEE/Reino Unido o la CCPA/CPRA en California), podés ejercer derechos de acceso, rectificación,
+              eliminación, limitación u oposición respecto de tus datos. Podés gestionarlos mediante los controles
+              indicados en la sección 6 o escribiéndonos directamente al correo de contacto.
+            </p>
+          </section>
+
+          <section>
+            <h2>9. Cambios a esta Política de Privacidad</h2>
+            <p>
+              Podemos actualizar esta Política de Privacidad si incorporamos nuevas funciones o cambian los requisitos
+              legales o de las tiendas de aplicaciones. Cualquier modificación entrará en vigencia al publicarse en esta
+              misma dirección web con su fecha de actualización correspondiente.
+            </p>
+          </section>
+
+          <section>
+            <h2>10. Contacto</h2>
+            <p>
+              Si tenés preguntas, sugerencias o solicitudes relacionadas con esta Política de Privacidad, podés escribir
+              a <strong><a class="contact-link" href="mailto:barrea.pablo@gmail.com">barrea.pablo@gmail.com</a></strong>.
+            </p>
+          </section>
+        </article>
+
+        <article id="panel-en" role="tabpanel" aria-labelledby="tab-en" lang="en" hidden>
+          <header class="doc-header">
+            <h1>Privacy Policy — Criss Cross: Dungeons</h1>
+            <div class="meta-list">
+              <p><strong>Last updated:</strong> December 27, 2026</p>
+              <p><strong>Application:</strong> Criss Cross: Dungeons (<code>com.omniboy.crisscrossdungeons</code>)</p>
+              <p><strong>Developer / Controller:</strong> Omniboy (Pablo Barrea)</p>
+              <p>
+                <strong>Contact:</strong>
+                <a class="contact-link" href="mailto:barrea.pablo@gmail.com">barrea.pablo@gmail.com</a>
+              </p>
+              <p>
+                <strong>Related document:</strong>
+                <a class="contact-link" href="../terminos/?lang=en">Terms and Conditions</a>
+              </p>
+            </div>
+          </header>
+
+          <section>
+            <h2>1. Overview</h2>
+            <p>
+              This Privacy Policy explains how information is handled when you use the mobile game
+              <strong>Criss Cross: Dungeons</strong> (<code>com.omniboy.crisscrossdungeons</code>), developed by
+              <strong>Omniboy (Pablo Barrea)</strong>.
+            </p>
+            <p>
+              Omniboy does <strong>not</strong> operate proprietary servers or user accounts, and does
+              <strong>not</strong> directly collect, store, or sell personal data. The app does not include in-app
+              purchases (IAP), Firebase, or proprietary analytics or crash-reporting SDKs. It integrates only the Google
+              third-party services described below (<strong>Google AdMob</strong> and, optionally on Android,
+              <strong>Google Play Games Services</strong>).
+            </p>
+          </section>
+
+          <section>
+            <h2>2. Data Stored Locally on Your Device</h2>
+            <p>
+              Your game progress, settings, and local play statistics are stored locally on your device. The app also
+              provides an optional manual JSON backup export and import feature that remains entirely under your control.
+              Omniboy has no access to your local game data or backup files.
+            </p>
+          </section>
+
+          <section>
+            <h2>3. Third-Party Services and Data They May Process</h2>
+            <p>
+              To provide optional rewarded ads and optional Android gaming features, the app integrates only the
+              following services provided by Google LLC:
+            </p>
+
+            <h3>a) Google AdMob (Advertising)</h3>
+            <p>
+              When your device is connected to the internet, the app may display optional rewarded ads through
+              <strong>Google AdMob</strong> (with no additional mediation networks). To serve, measure, cap frequency,
+              and prevent fraud in ads, Google AdMob may automatically collect and process:
+            </p>
+            <ul>
+              <li>Device advertising identifiers (such as the Android Advertising ID / <code>AD_ID</code>).</li>
+              <li>Approximate location inferred from your IP address.</li>
+              <li>Technical device information, operating system details, and ad interaction data.</li>
+              <li>Advertising SDK diagnostics and performance metrics.</li>
+            </ul>
+            <p>
+              In the European Economic Area (EEA), the United Kingdom, and Switzerland, the app uses
+              <strong>Google User Messaging Platform (UMP)</strong> to request your consent before initializing ad
+              measurement and personalization. You can review how Google handles this data in the
+              <a class="contact-link" href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer"
+                >Google Privacy Policy</a
+              >
+              and
+              <a
+                class="contact-link"
+                href="https://policies.google.com/technologies/partner-sites"
+                target="_blank"
+                rel="noopener noreferrer"
+                >How Google uses information from sites or apps that use our services</a
+              >.
+            </p>
+
+            <h3>b) Google Play Games Services (Optional on Android)</h3>
+            <p>
+              On Android, you may optionally choose to sign in with your <strong>Google Play Games</strong> account. If
+              you do, the service processes:
+            </p>
+            <ul>
+              <li>Your Google Play Games player ID (<code>playerId</code>) and display name (<code>displayName</code>).</li>
+              <li>Your in-game achievement progress.</li>
+              <li>
+                Optional cloud saves via <strong>Google Play Games Snapshots</strong> (syncing your game progress file
+                with your Google account).
+              </li>
+            </ul>
+            <p>
+              Signing in with Google Play Games is not required to play. Data processed by Google Play Games is governed
+              by the
+              <a class="contact-link" href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer"
+                >Google Privacy Policy</a
+              >.
+            </p>
+          </section>
+
+          <section>
+            <h2>4. Device Permissions</h2>
+            <p>
+              The Android app requests only the technical permissions required to run the game, handle local backups, and
+              connect with Google AdMob and Google Play Games (such as internet and network state access, vibration,
+              audio settings, and Advertising ID / AdServices permissions used by the Google Mobile Ads SDK).
+            </p>
+            <p>
+              The app does <strong>not</strong> request or access your camera, microphone, precise location (GPS),
+              contacts, calendar, SMS, or push notifications.
+            </p>
+          </section>
+
+          <section>
+            <h2>5. Children's Privacy</h2>
+            <p>
+              <em>Criss Cross: Dungeons</em> is intended for a general audience and is not directed at children under 13
+              years of age (or the equivalent minimum age in your jurisdiction). Omniboy does not knowingly collect
+              personal information from children. If you are a parent or guardian and believe a child has provided
+              personal information, please contact us at
+              <a class="contact-link" href="mailto:barrea.pablo@gmail.com">barrea.pablo@gmail.com</a>.
+            </p>
+          </section>
+
+          <section>
+            <h2>6. Data Retention, Control, and Deletion</h2>
+            <p>
+              Because Omniboy does not maintain proprietary accounts or servers, we do not retain your personal data in
+              our own databases. You can control or delete data associated with the game at any time:
+            </p>
+            <ul>
+              <li>
+                <strong>Local progress:</strong> permanently removed when you clear the app's storage in Android
+                settings or uninstall <em>Criss Cross: Dungeons</em>.
+              </li>
+              <li>
+                <strong>Cloud saves and Google Play Games profile:</strong> you can disconnect the game or delete saved
+                cloud data in the <em>Google Play Games</em> app (<em>Settings &gt; Delete Play Games account &amp;
+                data</em>) or from your Google account settings.
+              </li>
+              <li>
+                <strong>Advertising preferences and Advertising ID:</strong> you can reset or delete your Android
+                Advertising ID in <em>Settings &gt; Google &gt; Ads</em> on your device and manage ad personalization at
+                <a class="contact-link" href="https://adssettings.google.com" target="_blank" rel="noopener noreferrer"
+                  >adssettings.google.com</a
+                >.
+              </li>
+            </ul>
+          </section>
+
+          <section>
+            <h2>7. Security and International Transfers</h2>
+            <p>
+              Network communications with Google AdMob and Google Play Games are encrypted in transit (HTTPS/TLS).
+              Because these services are operated by Google LLC, technical data processed by those SDKs may be stored
+              and processed on servers located outside your country of residence under Google's security practices and
+              transfer safeguards.
+            </p>
+          </section>
+
+          <section>
+            <h2>8. Your Privacy Rights</h2>
+            <p>
+              Depending on where you live (including Argentina's Personal Data Protection Law No. 25.326, the GDPR in
+              the EEA/UK, or the CCPA/CPRA in California), you may have rights to access, correct, delete, restrict, or
+              object to the processing of your data. You can exercise these choices through the controls listed in
+              Section 6 or by contacting us by email.
+            </p>
+          </section>
+
+          <section>
+            <h2>9. Changes to This Privacy Policy</h2>
+            <p>
+              We may update this Privacy Policy if we add new features or if legal or app store requirements change. Any
+              update takes effect upon posting at this URL with the revised date.
+            </p>
+          </section>
+
+          <section>
+            <h2>10. Contact</h2>
+            <p>
+              If you have any questions or privacy requests, please contact
+              <strong><a class="contact-link" href="mailto:barrea.pablo@gmail.com">barrea.pablo@gmail.com</a></strong>.
+            </p>
+          </section>
+        </article>
+      </div>
+    </main>
+
+    <script>
+      (function () {
+        var titles = {
+          es: 'Política de Privacidad — Criss Cross: Dungeons',
+          en: 'Privacy Policy — Criss Cross: Dungeons',
+        };
+        var tabEs = document.getElementById('tab-es');
+        var tabEn = document.getElementById('tab-en');
+        var panelEs = document.getElementById('panel-es');
+        var panelEn = document.getElementById('panel-en');
+
+        function setLang(lang) {
+          var isEn = lang === 'en';
+          tabEs.setAttribute('aria-selected', String(!isEn));
+          tabEn.setAttribute('aria-selected', String(isEn));
+          tabEs.tabIndex = isEn ? -1 : 0;
+          tabEn.tabIndex = isEn ? 0 : -1;
+          panelEs.hidden = isEn;
+          panelEn.hidden = !isEn;
+          document.documentElement.lang = isEn ? 'en' : 'es';
+          document.title = titles[isEn ? 'en' : 'es'];
+        }
+
+        tabEs.addEventListener('click', function () {
+          setLang('es');
+        });
+        tabEn.addEventListener('click', function () {
+          setLang('en');
+        });
+
+        [tabEs, tabEn].forEach(function (tab) {
+          tab.addEventListener('keydown', function (event) {
+            if (event.key === 'ArrowRight' || event.key === 'ArrowLeft') {
+              var next = tab === tabEs ? tabEn : tabEs;
+              next.click();
+              next.focus();
+            }
+          });
+        });
+
+        var params = new URLSearchParams(window.location.search);
+        var initialLang = params.get('lang');
+        if (initialLang === 'en' || window.location.hash === '#en') {
+          setLang('en');
+        } else {
+          setLang('es');
+        }
+      })();
+    </script>
+  </body>
+</html>
